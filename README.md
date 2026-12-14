@@ -1,5 +1,5 @@
 # PrimeTeams Desktop Timer releases
 
-This is the shared download and release repository for PrimeTeams Desktop Timer on macOS and Windows.
+This is the shared download and update repository for PrimeTeams Desktop Timer on macOS and Windows.
 
-The Windows installer checks this repository for updates. macOS installers can be distributed through the same Releases page.
+After installing an updater-enabled build, open the app normally. When a newer version is available, PrimeTeams Timer prompts you to download it and restart to install it.
